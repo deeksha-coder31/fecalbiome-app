@@ -1,0 +1,280 @@
+/* RESET STYLING */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(145deg, #021d16, #000913, #001a12);
+  color: #e8fdf2;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+/* main layout structure */
+.layout {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #022f22, #012015, #00150d);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid rgba(0, 255, 140, 0.1);
+}
+
+.sidebar-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #baffdd;
+}
+
+.side-btn {
+  background: none;
+  color: #d3f8e9;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  margin-bottom: 8px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.side-btn:hover {
+  background: rgba(0, 255, 153, 0.18);
+}
+
+.side-btn-active {
+  background: #14e58a;
+  color: #022f22;
+  font-weight: 600;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  font-size: 12px;
+  line-height: 1.4;
+  opacity: 0.6;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+}
+
+/* CARD */
+.card {
+  background: rgba(0, 25, 18, 0.65);
+  border: 1px solid rgba(0, 255, 115, 0.2);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(0, 255, 140, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+.card h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #afffe4;
+}
+
+.subtitle {
+  color: #c9ffef;
+  margin-bottom: 20px;
+}
+
+/* DASHBOARD BOXES */
+.dashboard-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 18px;
+}
+
+.dashboard-box {
+  flex: 1;
+  background: rgba(0, 55, 38, 0.6);
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 255, 145, 0.18);
+}
+
+.dashboard-box h3 {
+  font-size: 19px;
+  color: #9fffdc;
+  margin-bottom: 6px;
+}
+
+.list li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* FORM */
+.form {
+  margin-top: 14px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #cafee2;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 255, 140, 0.35);
+  background: rgba(0, 32, 25, 0.5);
+  color: #dfffef;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #25ffad;
+  box-shadow: 0 0 10px rgba(0, 255, 165, 0.3);
+}
+
+.primary-btn {
+  padding: 12px 22px;
+  background: #14e58a;
+  border: none;
+  color: #033321;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.primary-btn:hover {
+  transform: scale(1.04);
+  background: #1aff9e;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* TABLE */
+.table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid rgba(0, 255, 140, 0.2);
+  padding: 10px;
+  text-align: left;
+}
+
+.table th {
+  color: #80ffd6;
+  font-weight: 600;
+}
+
+.info-text {
+  margin-top: 12px;
+  opacity: 0.6;
+}
+
+.warning-text {
+  margin-top: 16px;
+  background: rgba(255, 215, 55, 0.2);
+  padding: 14px;
+  color: #ffe29a;
+  border-radius: 12px;
+}
+
+/* -------- LOGIN PAGE -------- */
+.auth-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  width: 480px;
+  padding: 35px;
+  border-radius: 18px;
+  background: rgba(0, 32, 23, 0.65);
+  border: 1px solid rgba(0, 255, 145, 0.25);
+  box-shadow: 0 0 30px rgba(0, 255, 145, 0.2);
+  text-align: center;
+}
+
+.auth-avatar {
+  width: 70px;
+  height: 70px;
+  background: #14e58a;
+  border-radius: 50%;
+  color: #033321;
+  font-size: 26px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 12px auto;
+}
+
+.auth-app-name {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 6px;
+  color: #b8ffe7;
+}
+
+.auth-sub {
+  font-size: 13px;
+  opacity: 0.6;
+  margin-bottom: 12px;
+}
+
+.auth-hint {
+  margin-top: 14px;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .content {
+    padding: 18px;
+  }
+}
