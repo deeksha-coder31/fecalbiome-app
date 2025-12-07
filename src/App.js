@@ -19,8 +19,10 @@ function App() {
     const fetchData = async () => {
       try {
         const [donorRes, recipientRes] = await Promise.all([
-          fetch("http://localhost:5000/api/donors"),
-          fetch("http://localhost:5000/api/recipients"),
+          fetch(fetch("https://fecalbiome-app.onrender.com/api/donors")
+          ),
+          fetch(fetch("https://fecalbiome-app.onrender.com/api/recipients")
+          ),
         ]);
 
         const [donorData, recipientData] = await Promise.all([
